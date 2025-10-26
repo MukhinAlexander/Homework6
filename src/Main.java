@@ -64,7 +64,7 @@ public class Main {
         //case №9
 
         int newSalary = 29000;
-        int newTotal = 0;
+        float newTotal = 0;
         for (int month = 1; month <= 12 ; month++){
             newTotal = newTotal + newTotal/100;
             newTotal = newTotal + newSalary;
